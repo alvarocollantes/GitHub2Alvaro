@@ -1,0 +1,3 @@
+Nombre: Alvaro
+Apellidos: Collantes Thacco
+Libro favorito: Harry Potter y la piedra filosofal
